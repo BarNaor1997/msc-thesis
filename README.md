@@ -73,7 +73,7 @@ The focal loss is `torchvision.ops.sigmoid_focal_loss` (Lin et al. 2017).
 
 ## External layers
 
-Every Earth Engine asset of the pipeline lives in `projects/bar-project-457815/assets/thesis_final/`; assets outside that folder belong to the earlier pipeline.
+Every Earth Engine asset of the pipeline lives in `projects/bar-project-457815/assets/thesis_final/`.
 
 
 Three external layers enter the pipeline; each has an alignment check in code.
@@ -82,10 +82,10 @@ Three external layers enter the pipeline; each has an alignment check in code.
 |---|---|---|---|
 | JNF fire-scar inventory | `kkl_fire_scars/fires_scars_otef_6991.shp` | Israeli Grid 05/12 (EPSG:6991) | `thesis_final/fires_kkl`, created by notebook 00 | notebook 00, section 5 |
 | Study-area boundary | `study_area/gaza_envelope_for_decell_Dissolve.shp` | Israeli TM Grid (EPSG:2039) | `thesis_final/study_area`, created by notebook 00 | administrative line; converted with the official transformation |
-| Land cover, yearly 2018-2025 | `landcover_smoothed/landcover_smoothed_<year>.tif`, `based_on_<year>.tif` | WGS 84 | `thesis_final/landcover_smoothed_yearly`, copied unchanged by notebook 00 | checked 19 Nov 2026 per source layer at 10 m: best fit at offset (0, 0) |
+| Land cover, yearly 2018-2025 | `landcover_smoothed/landcover_smoothed_<year>.tif`, `based_on_<year>.tif` | WGS 84 | `thesis_final/landcover_smoothed_yearly`, copied unchanged by notebook 00 | checked per source layer at 10 m: best fit at offset (0, 0) |
 
-Assets of the earlier pipeline that were uploaded directly from the Israeli grids (`fires_scars_otef_6991`, `gaza_envelope_for_decell_Dissolve`) are displaced by about 65 m west and 43 m south and are used only for comparison in notebook 00.
+Copies of the two layers uploaded directly from the Israeli grids (`fires_scars_otef_6991`, `gaza_envelope_for_decell_Dissolve`) are displaced by about 65 m west and 43 m south and are used only for comparison in notebook 00.
 
 ## Masks
 
-Built-up land cover (class 50) is removed from the analysis. No other mask is used: the earlier infrastructure mask is not part of this pipeline. Roads narrower than a 10 m pixel are not removed; OpenStreetMap roads are used only in the evaluation, to test whether false detections concentrate near roads.
+Built-up land cover (class 50) is removed from the analysis. No other mask is used. Roads narrower than a 10 m pixel are not removed; OpenStreetMap roads are used only in the evaluation, to test whether false detections concentrate near roads.
