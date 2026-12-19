@@ -1,0 +1,11 @@
+# Python and notebook caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data and every output derived from it (licensed JNF inventory; never published)
+data/
+outputs/
+
+# Notebook builders (local tooling)
+nbbuild/
